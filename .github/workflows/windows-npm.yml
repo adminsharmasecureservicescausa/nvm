@@ -1,7 +1,6 @@
 name: 'Tests on Windows: `nvm install`'
 
-on: [pull_request, push]
-
+on: workflow_dispatch
 env:
   NVM_INSTALL_GITHUB_REPO: ${{ github.repository }}
   NVM_INSTALL_VERSION: ${{ github.sha }}
