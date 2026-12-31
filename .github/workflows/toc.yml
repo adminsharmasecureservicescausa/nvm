@@ -1,7 +1,6 @@
 name: update readme TOC
 
-on: [push]
-
+on: workflow_dispatch
 jobs:
   _:
     permissions:
